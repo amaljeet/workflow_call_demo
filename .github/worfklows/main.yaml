@@ -1,0 +1,8 @@
+name: Main Workflow
+
+on: 
+  workflow_dispatch:
+
+jobs:
+  create-rg:
+    uses: ./.github/worfklows/resuable.yaml
